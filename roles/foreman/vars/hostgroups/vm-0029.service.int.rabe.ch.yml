@@ -182,9 +182,9 @@ foreman_hostgroup:
                 - name: owncloud
                   restart: always
                   livenessProbe:
-                    httpGet:
-                      path: "/login/"
-                      port: 8080
+                    exec:
+                      command:
+                        - "/usr/bin/healthcheck"
                   image: docker.io/owncloud/server:11.1.0@sha256:60f13cb41959d9a4abc44535409d113107efb64b83764efbcc3530c12c4de98d
                   volumeMounts:
                     - mountPath: /mnt/data:rw,Z
