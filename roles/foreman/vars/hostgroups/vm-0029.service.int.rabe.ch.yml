@@ -25,6 +25,14 @@ foreman_hostgroup:
         python3-xmltodict
         python3-ldap
         glusterfs-fuse
+    - name: custom_repositories
+      parameter_type: string
+      value: |-
+        repo --name epel --baseurl http://foreman.service.int.rabe.ch/pulp/content/RaBe/Prod/AlmaLinux_9_x86_64/custom/epel9/epel9/
+    - name: post_commands
+      parameter_type: string
+      value: |-
+        echo 'server-005.storage.int.rabe.ch:/tier1-owncloud-users-02  /srv/tier1-owncloud-users-02  glusterfs  defaults,rw,_netdev,context="system_u:object_r:container_file_t:s0",backupvolfile-server=server-006.storage.int.rabe.ch 0 0' >> /etc/fstab
     - name: certificate_requests
       parameter_type: yaml
       value:
