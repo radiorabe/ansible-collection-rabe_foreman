@@ -79,6 +79,8 @@
             product: AlmaLinux 9
           - name: AlmaLinux 9 RT x86_64
             product: AlmaLinux 9
+          - name: AlmaLinux 9 Storage GlusterFS 10 x86_64
+            product: AlmaLinux 9
           - name: Foreman Client 3.14 EL9 x86_64
             product: Foreman Client 3.14 EL9
           - name: Extra Packages for Enterprise Linux 9 x86_64

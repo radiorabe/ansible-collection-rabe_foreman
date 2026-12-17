@@ -36,6 +36,8 @@
             override: disabled
           - label: RaBe_alma9_alma9_nfv
             override: disabled
+          - label: RaBe_alma9_alma9_storage_glusterfs10
+            override: disabled
           - label: RaBe_rabeel9_rabeel9_rabezabbix
             override: enabled
           - label: RaBe_zabbix70_zabbix70
