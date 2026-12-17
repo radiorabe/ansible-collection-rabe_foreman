@@ -130,6 +130,12 @@
             url: https://repo.almalinux.org/almalinux/9/RT/x86_64/os/
             download_policy: on_demand
             auto_enabled: false
+          - name: AlmaLinux 9 Storage GlusterFS 10 x86_64
+            content_type: yum
+            label: alma9_storage_glusterfs10
+            url: https://mirror.stream.centos.org/SIGs/9-stream/storage/x86_64/gluster-10/
+            download_policy: on_demand
+            auto_enabled: false
       - name: AlmaLinux 10
         label: alma10
         repositories:
