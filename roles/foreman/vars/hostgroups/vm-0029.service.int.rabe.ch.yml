@@ -244,6 +244,10 @@ foreman_hostgroup:
                       value: "true"
                     - name: OWNCLOUD_REDIS_HOST
                       value: "redis"
+                    - name: OWNCLOUD_SESSION_SAVE_HANDLER
+                      value: "redis"
+                    - name: OWNCLOUD_SESSION_SAVE_PATH
+                      value: "tcp://redis:6379"
                     - name: OWNCLOUD_MAIL_DOMAIN
                       value: "rabe.ch"
                     - name: OWNCLOUD_MAIL_FROM_ADDRESS
