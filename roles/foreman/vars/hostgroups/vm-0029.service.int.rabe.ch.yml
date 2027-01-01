@@ -78,21 +78,27 @@ foreman_hostgroup:
           single_branch: true
           version: main
           force: true
+    - name: owncloud_db_host
+      parameter_type: string
+      value: "{{ '{{' }} undef('variable owncloud_db_host needs to be set in host') {{ '}}' }}"
+    - name: owncloud_db_name
+      parameter_type: string
+      value: "{{ '{{' }} undef('variable owncloud_db_name needs to be set in host') {{ '}}' }}"
     - name: owncloud_db_password
       parameter_type: string
       value: "{{ '{{' }} undef('variable owncloud_db_password needs to be set in host') {{ '}}' }}"
-    - name: owncloud_db_user
+    - name: owncloud_db_username
       parameter_type: string
-      value: "{{ '{{' }} undef('variable owncloud_db_user needs to be set in host') {{ '}}' }}"
-    - name: owncloud_mail_smtp_hostname
+      value: "{{ '{{' }} undef('variable owncloud_db_username needs to be set in host') {{ '}}' }}"
+    - name: owncloud_mail_smtp_host
       parameter_type: string
-      value: "{{ '{{' }} undef('variable owncloud_mail_smtp_hostname needs to be set in host') {{ '}}' }}"
+      value: "{{ '{{' }} undef('variable owncloud_mail_smtp_host needs to be set in host') {{ '}}' }}"
     - name: owncloud_mail_smtp_password
       parameter_type: string
       value: "{{ '{{' }} undef('variable owncloud_mail_smtp_password needs to be set in host') {{ '}}' }}"
-    - name: owncloud_mail_smtp_username
+    - name: owncloud_mail_smtp_name
       parameter_type: string
-      value: "{{ '{{' }} undef('variable owncloud_mail_smtp_username needs to be set in host') {{ '}}' }}"
+      value: "{{ '{{' }} undef('variable owncloud_mail_smtp_name needs to be set in host') {{ '}}' }}"
     - name: owncloud_oidc_client_id
       parameter_type: string
       value: "{{ '{{' }} undef('variable owncloud_oidc_client_id needs to be set in host') {{ '}}' }}"
@@ -102,12 +108,12 @@ foreman_hostgroup:
     - name: populate_group_shares_ipa_server
       parameter_type: string
       value: "{{ '{{' }} undef('variable populate_group_shares_ipa_server needs to be set in host') {{ '}}' }}"
-    - name: populate_group_shares_ldap_user
+    - name: populate_group_shares_ipa_user
       parameter_type: string
-      value: "{{ '{{' }} undef('variable populate_group_shares_ldap_user needs to be set in host') {{ '}}' }}"
-    - name: populate_group_shares_ldap_password
+      value: "{{ '{{' }} undef('variable populate_group_shares_ipa_user needs to be set in host') {{ '}}' }}"
+    - name: populate_group_shares_ipa_password
       parameter_type: string
-      value: "{{ '{{' }} undef('variable populate_group_shares_ldap_password needs to be set in host') {{ '}}' }}"
+      value: "{{ '{{' }} undef('variable populate_group_shares_ipa_password needs to be set in host') {{ '}}' }}"
     - name: populate_group_shares_nc_federated_server
       parameter_type: string
       value: "{{ '{{' }} undef('variable populate_group_shares_nc_federated_server needs to be set in host') {{ '}}' }}"
